@@ -302,7 +302,7 @@ The following integrations are now available via the Home Assistant UI:
 
 - **[CalDAV]**, done by [@allenporter]
 - **[Fast.com]**, done by [@erwindouna]
-- **[Ping]**, done by [@jpbede]
+- **[Ping]**, done by [@jpbede]. Please also see [backward-incompatible changes](#Backward-incompatible changes) if you rely on specifiy scan_intervals.
 
 [@allenporter]: https://github.com/allenporter
 [@erwindouna]: https://github.com/erwindouna
